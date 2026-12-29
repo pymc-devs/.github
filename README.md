@@ -1,4 +1,5 @@
-# .github
-Default community health files for all repos in the PyMC-devs GitHub org. They will be used by GitHub for all repos, unless there's a file with the same name (e.g. CODE_OF_CONDUCT.md) in reponame/.github/.
+# GSoC 2027
 
-See [About default community health files](https://help.github.com/en/articles/creating-a-default-community-health-file-for-your-organization) for more details.
+Please note:
+PyMC will not be participating in GSoC 2027.
+
